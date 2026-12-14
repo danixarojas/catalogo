@@ -1,0 +1,473 @@
+{
+ "wa": "573057768958",
+ "P": [
+  {
+   "id": "c1",
+   "n": "Splash Mango Sensual + Mantequilla Fatal Seduction",
+   "cat": "combo",
+   "st": 1,
+   "d": "Combo · edición limitada",
+   "img": [
+    "f_mt_fatal.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "c2",
+   "n": "Crema Fatal Seduction + Mantequilla Mango Sensual",
+   "cat": "combo",
+   "st": 1,
+   "d": "Combo · edición limitada",
+   "img": [
+    "f_mt_mango.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "c3",
+   "n": "Splash Coco Summer + Mantequilla Vanilla Twist",
+   "cat": "combo",
+   "st": 2,
+   "d": "Combo · edición limitada",
+   "img": [],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "c4",
+   "n": "Crema Hot Berry + Perfume para el cabello Fragancia Arriesgada",
+   "cat": "combo",
+   "st": 1,
+   "d": "Combo · edición limitada",
+   "img": [
+    "f_cr_hot.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "c5",
+   "n": "Body Mist Spring Sunset + Mantequilla Purple Spell",
+   "cat": "combo",
+   "st": 1,
+   "d": "Combo · edición limitada",
+   "img": [
+    "f_bm_spring.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "c6",
+   "n": "Splash Fatal Seduction + Crema Mango Sensual",
+   "cat": "combo",
+   "st": 1,
+   "d": "Combo · edición limitada",
+   "img": [],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "c7",
+   "n": "Body Mist Magic Dream + Crema Mango Sensual",
+   "cat": "combo",
+   "st": 1,
+   "d": "Combo · edición limitada",
+   "img": [],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "c8",
+   "n": "Crema Mango Sensual + Mantequilla Hot Berry",
+   "cat": "combo",
+   "st": 1,
+   "d": "Combo · edición limitada",
+   "img": [],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "c9",
+   "n": "Body Mist Cool Fantasy + Crema Fresh Kiss",
+   "cat": "combo",
+   "st": 2,
+   "d": "Combo · edición limitada · en caja de regalo",
+   "img": [
+    "f_box_cool.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "gift": true
+  },
+  {
+   "id": "k1",
+   "n": "Dúo Chiffon",
+   "cat": "kit",
+   "st": 0,
+   "d": "Mantequilla + crema del mismo aroma: el perfume dura más en la piel",
+   "img": [
+    "f_mt_chiffon.jpg",
+    "f_cr_chiffon.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "comp": {
+    "mt_chiffon": 1,
+    "cr_chiffon": 1
+   }
+  },
+  {
+   "id": "k2",
+   "n": "Ritual Tropical",
+   "cat": "kit",
+   "st": 0,
+   "d": "Splash Bubble Crush + Mantequilla Passion Fruit",
+   "img": [
+    "f_sp_crush.jpg",
+    "f_mt_passion.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "comp": {
+    "sp_crush": 1,
+    "mt_passion": 1
+   }
+  },
+  {
+   "id": "k3",
+   "n": "Mango Lovers",
+   "cat": "kit",
+   "st": 0,
+   "d": "Mantequilla Mango Sensual + Splash Bubble Rain",
+   "img": [
+    "f_mt_mango.jpg",
+    "f_sp_rain.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "comp": {
+    "mt_mango": 1,
+    "sp_rain": 1
+   }
+  },
+  {
+   "id": "k4",
+   "n": "Kit Spa Completo",
+   "cat": "kit",
+   "st": 0,
+   "d": "Mantequilla Mango Sensual + Crema Chiffon + Splash Bubble Crush",
+   "img": [
+    "f_mt_mango.jpg",
+    "f_cr_chiffon.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "comp": {
+    "mt_mango": 1,
+    "cr_chiffon": 1,
+    "sp_crush": 1
+   }
+  },
+  {
+   "id": "k5",
+   "n": "Brillo de Verano",
+   "cat": "kit",
+   "st": 0,
+   "d": "Body mist Sun Kisses con escarcha + Mantequilla Coco Summer",
+   "img": [
+    "f_bm_sun.jpg",
+    "f_mt_coco.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "comp": {
+    "bm_sun": 1,
+    "mt_coco": 1
+   }
+  },
+  {
+   "id": "k6",
+   "n": "Azul Fresh",
+   "cat": "kit",
+   "st": 0,
+   "d": "Body mist Fresh Roses con escarcha + Mantequilla Fresh Kiss",
+   "img": [
+    "f_bm_roses.jpg",
+    "f_mt_fresh.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "comp": {
+    "bm_roses": 1,
+    "mt_fresh": 1
+   }
+  },
+  {
+   "id": "k7",
+   "n": "Con Amor",
+   "cat": "kit",
+   "st": 0,
+   "d": "Body mist I Love You con escarcha + Mantequilla Sandía",
+   "img": [
+    "f_bm_love.jpg",
+    "f_mt_sandia.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "comp": {
+    "bm_love": 1,
+    "mt_sandia": 1
+   }
+  },
+  {
+   "id": "k8",
+   "n": "Dúo Splash",
+   "cat": "kit",
+   "st": 0,
+   "d": "Splash Bubble Crush + Splash Bubble Rain",
+   "img": [
+    "f_sp_crush.jpg",
+    "f_sp_rain.jpg"
+   ],
+   "p": 0,
+   "op": 0,
+   "comp": {
+    "sp_crush": 1,
+    "sp_rain": 1
+   }
+  },
+  {
+   "id": "mt_mango",
+   "n": "Mantequilla Mango Sensual",
+   "cat": "mt",
+   "st": 9,
+   "d": "Mantequilla corporal · 200 g · vitamina E y colágeno",
+   "img": [
+    "f_mt_mango.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "mt_passion",
+   "n": "Mantequilla Passion Fruit",
+   "cat": "mt",
+   "st": 8,
+   "d": "Mantequilla corporal · 200 g · vitamina E y colágeno",
+   "img": [
+    "f_mt_passion.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "mt_fresh",
+   "n": "Mantequilla Fresh Kiss",
+   "cat": "mt",
+   "st": 5,
+   "d": "Mantequilla corporal · 200 g · vitamina E y colágeno",
+   "img": [
+    "f_mt_fresh.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "mt_sandia",
+   "n": "Mantequilla Sandía",
+   "cat": "mt",
+   "st": 4,
+   "d": "Mantequilla corporal · 200 g · vitamina E y colágeno",
+   "img": [
+    "f_mt_sandia.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "mt_coco",
+   "n": "Mantequilla Coco Summer",
+   "cat": "mt",
+   "st": 4,
+   "d": "Mantequilla corporal · 200 g · vitamina E y colágeno",
+   "img": [
+    "f_mt_coco.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "mt_chiffon",
+   "n": "Mantequilla Chiffon",
+   "cat": "mt",
+   "st": 3,
+   "d": "Mantequilla corporal · 200 g · vitamina E y colágeno",
+   "img": [
+    "f_mt_chiffon.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "mt_fatal",
+   "n": "Mantequilla Fatal Seduction",
+   "cat": "mt",
+   "st": 3,
+   "d": "Mantequilla corporal · 200 g · vitamina E y colágeno",
+   "img": [
+    "f_mt_fatal.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "cr_chiffon",
+   "n": "Crema Chiffon",
+   "cat": "cr",
+   "st": 9,
+   "d": "Crema corporal · 200 ml · vitamina E y colágeno",
+   "img": [
+    "f_cr_chiffon.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "cr_vanilla",
+   "n": "Crema Vanilla Twist",
+   "cat": "cr",
+   "st": 1,
+   "d": "Crema corporal · 200 ml · vitamina E y colágeno",
+   "img": [
+    "f_cr_vanilla.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "cr_hot",
+   "n": "Crema Hot Berry",
+   "cat": "cr",
+   "st": 1,
+   "d": "Crema corporal · 200 ml · vitamina E y colágeno",
+   "img": [
+    "f_cr_hot.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "sp_crush",
+   "n": "Splash Bubble Crush",
+   "cat": "sp",
+   "st": 9,
+   "d": "Splash Burbujas de Aroma · 250 ml",
+   "img": [
+    "f_sp_crush.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "sp_rain",
+   "n": "Splash Bubble Rain",
+   "cat": "sp",
+   "st": 7,
+   "d": "Splash Burbujas de Aroma · 250 ml",
+   "img": [
+    "f_sp_rain.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "bm_love",
+   "n": "Body Mist I Love You",
+   "cat": "bm",
+   "st": 2,
+   "d": "Body mist con escarcha · 250 ml",
+   "img": [
+    "f_bm_love.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "bm_roses",
+   "n": "Body Mist Fresh Roses",
+   "cat": "bm",
+   "st": 2,
+   "d": "Body mist con escarcha · 250 ml",
+   "img": [
+    "f_bm_roses.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "bm_sun",
+   "n": "Body Mist Sun Kisses",
+   "cat": "bm",
+   "st": 2,
+   "d": "Body mist con escarcha · 250 ml",
+   "img": [
+    "f_bm_sun.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "bm_cool",
+   "n": "Body Mist Cool Fantasy",
+   "cat": "bm",
+   "st": 1,
+   "d": "Body mist con escarcha · 250 ml",
+   "img": [
+    "f_bm_cool.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "bm_spring",
+   "n": "Body Mist Spring Sunset",
+   "cat": "bm",
+   "st": 1,
+   "d": "Body mist · 250 ml",
+   "img": [
+    "f_bm_spring.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "bm_always",
+   "n": "Body Mist Always Yours",
+   "cat": "bm",
+   "st": 1,
+   "d": "Body mist · 250 ml",
+   "img": [
+    "f_bm_always.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  },
+  {
+   "id": "bm_bright",
+   "n": "Body Mist Bright Love",
+   "cat": "bm",
+   "st": 1,
+   "d": "Body mist · 250 ml",
+   "img": [
+    "f_bm_bright.jpg"
+   ],
+   "p": 0,
+   "op": 0
+  }
+ ],
+ "log": [],
+ "hero": "f_box_cool.jpg"
+}
